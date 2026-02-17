@@ -1,5 +1,4 @@
 import { evaluate, getAnswers, getProposalApi, getQuestionsApi, saveAnswer } from './store.js';
-import './style.css';
 
 export let quizzData;
 export let currentQuestion;
@@ -23,10 +22,14 @@ export function initQuizz(questions) {
 async function showQuestion() {
   quizzData = await getQuestionsApi();
     
-  for (let i = 0; i < quizzData.length; i++) {
-    let proposals = await getProposalApi(quizzData[i].id);
-    quizzData[i].proposals = proposals;
-  }
+  // Utilisation de Promise.all pour paralléliser les requêtes de proposals
+  // au lieu de les faire séquentiellement (évite N requêtes en série)
+  const proposalsPromises = quizzData.map(question => getProposalApi(question.id));
+  const allProposals = await Promise.all(proposalsPromises);
+
+  quizzData.forEach((question, index) => {
+    question.proposals = allProposals[index];
+  });
 
   const question = quizzData[currentQuestion];
   questionElement.innerText = question.label
