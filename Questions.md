@@ -8,13 +8,13 @@ Réponse: 68.21 kB
 Réponse: Il n'est pas lisible, l'interet de est de vraiment optimiser, et sans s'en rendre compte le fait de suivre une architecture au niveau du code suivant la taille du projet, ca compte, en dev on ne les minifie pas car il n'y a aucun interet à le faire, on teste la performance en prod pas en dev.
 
 # Q4 : Donner la tailles des fichiers générer par la commande.
-Réponse:
+Réponse:46.39 kB
 
 # Q5: Quel est l'intérêt du HMR ?
-Réponse:
+Réponse: elle mets à jour directement la page sans avoir besoin de refresh la page
 
 # Q6: Donner la tailles des fichiers générer par la commande. Pourquoi il faut être vigilant sur les libraires et autre composant qu'on ajoute dans nos applications d'un point de vue éco-responsable ?
-Réponse:
+Réponse:51.92 kB, d'un point de vue ecoresponsable, en recuperant une seule librairie l'app à pris +/-6 kB, pour implementer une seule chose
 
 # Q7: Noter les nom des différents fichiers qui ont été générés par la commande.
 Réponse:
