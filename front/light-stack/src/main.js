@@ -4,7 +4,7 @@ import './style.css';
 document.querySelector('#app').innerHTML = `
         <div class="header">
           <h1>My Quizz</h1>
-          Pour accéder a la page /about <a href="about/">click ici</a>
+          <!-- Pour accéder a la page /about <a href="about/">click ici</a> -->
         </div>
 
 
@@ -45,7 +45,7 @@ document.querySelector('#app').innerHTML = `
           </div>
           <div class="rightcolumn">
             <div class="card">
-              <img src="/question.gif" width="500" height="600">
+              <img src="/question.webp" width="500" height="600">
             </div>
         </div>
 
