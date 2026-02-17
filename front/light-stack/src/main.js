@@ -3,36 +3,23 @@ import './style.css';
 
 document.querySelector('#app').innerHTML = `
         <div class="header">
+          <img src="/question.svg" width="120" height="144" alt="Quiz illustration" class="logo">
           <h1>My Quizz</h1>
           Pour accéder a la page /about <a href="about/">click ici</a>
         </div>
 
 
         <div class="topnav">
-          <a href="#" class="fa fa-facebook"></a>
-          <a href="#" class="fa fa-twitter"></a>
-          <a href="#" class="fa fa-google"></a>
-          <a href="#" class="fa fa-linkedin"></a>
-          <a href="#" class="fa fa-youtube"></a>
-          <a href="#" class="fa fa-instagram"></a>
-          <a href="#" class="fa fa-pinterest"></a>
-          <a href="#" class="fa fa-snapchat-ghost"></a>
-          <a href="#" class="fa fa-skype"></a>
-          <a href="#" class="fa fa-android"></a>
-          <a href="#" class="fa fa-dribbble"></a>
-          <a href="#" class="fa fa-vimeo"></a>
-          <a href="#" class="fa fa-tumblr"></a>
-          <a href="#" class="fa fa-vine"></a>
-          <a href="#" class="fa fa-foursquare"></a>
-          <a href="#" class="fa fa-stumbleupon"></a>
-          <a href="#" class="fa fa-flickr"></a>
-          <a href="#" class="fa fa-yahoo"></a>
-          <a href="#" class="fa fa-reddit"></a>
-          <a href="#" class="fa fa-rss"></a>
+          <!-- Remplacement des 20 icônes Font Awesome par 5 liens texte simples -->
+          <!-- Économie: suppression du chargement de font-awesome.min.css (~30KB gzipped) -->
+          <a href="#" class="social-link">Facebook</a>
+          <a href="#" class="social-link">Twitter</a>
+          <a href="#" class="social-link">LinkedIn</a>
+          <a href="#" class="social-link">YouTube</a>
+          <a href="#" class="social-link">Instagram</a>
         </div>
 
         <div class="row">
-          <div class="leftcolumn">
             <div class="card">
               <h1>Nom étudiant</h1>
               <h5>description</h5>
@@ -41,17 +28,13 @@ document.querySelector('#app').innerHTML = `
                 <div id="question"></div>
                 <div id="proposals"></div>
               </div>
-            </div>
           </div>
-          <div class="rightcolumn">
-            <div class="card">
-              <img src="/question.gif" width="500" height="600">
-            </div>
+
         </div>
 
-        <div class="footer">
+        <footer class="footer">
           <h2>@2024</h2>
-        </div>
+        </footer>
 `
 
 initQuizz();
