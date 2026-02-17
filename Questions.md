@@ -39,23 +39,27 @@ Réponse:
 L'intérêt du code splitting c'est que la page consultée ne télécharge que les fichiers la concernant et ne télécharge pas tous les fichiers non utilisés.
 
 # Q11: Ajouter le screen de votre score :
-Screen:
+Screen: 
+- Pour la page about :
+![alt text](image.png)
 
+- Pour la page d'accueil :
+![alt text](image-1.png)
 
 # Q12:  Proposition 1
-Description:
-Nb de requête total du parcours de l'utilisateur:
-Taille total des requêtes du parcours de l'utilisateur:
-Taille total des fichiers généré :
+Description: Changement de la couleur des textes pour corriger le contraste 
+Nb de requête total du parcours de l'utilisateur: inchangé
+Taille total des requêtes du parcours de l'utilisateur: inchangé
+Taille total des fichiers généré : inchangé
 
 # Q13:  Proposition 2
-Description:
+Description: Changement du format de l'image gif en webp.
 Nb de requête total du parcours de l'utilisateur:
 Taille total des requêtes du parcours de l'utilisateur:
 Taille total des fichiers généré :
 
 # Q14:  Proposition 3
-Description:
+Description: Supprimer page about qui est vide ou mettre ses réseaux sociaux sur la page about.
 Nb de requête total du parcours de l'utilisateur:
 Taille total des requêtes du parcours de l'utilisateur:
 Taille total des fichiers générés :
