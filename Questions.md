@@ -47,6 +47,7 @@ Nous voyons directement tout ce qui se passe dans le navigateur, et donc optimis
 
 # Q11: Ajouter le screen de votre score :
 Screen:
+![alt text](image.png)
 
 
 # Q12:  Proposition 1
